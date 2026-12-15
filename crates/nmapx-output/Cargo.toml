@@ -1,0 +1,9 @@
+[package]
+name = "nmapx-output"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+[dependencies]
+nmapx-core = { path = "../nmapx-core" }
+serde_json.workspace = true

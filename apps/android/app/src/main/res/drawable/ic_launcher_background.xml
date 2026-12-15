@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF0B1120" android:offset="0.0" />
+                <item android:color="#FF0F2D3A" android:offset="0.55" />
+                <item android:color="#FF134E4A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle outer radar grid circles -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,14 A40,40 0 1,0 54,94 A40,40 0 1,0 54,14 Z"
+        android:strokeAlpha="0.16"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeWidth="0.9" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,30 A24,24 0 1,0 54,78 A24,24 0 1,0 54,30 Z"
+        android:strokeAlpha="0.20"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeWidth="0.8" />
+    <!-- Subtle radar crosshairs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,14 L54,94 M14,54 L94,54"
+        android:strokeAlpha="0.10"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeWidth="0.7" />
+</vector>

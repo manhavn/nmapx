@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Rounded square badge -->
+    <path android:pathData="M10,2 L38,2 A8,8 0 0,1 46,10 L46,38 A8,8 0 0,1 38,46 L10,46 A8,8 0 0,1 2,38 L2,10 A8,8 0 0,1 10,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="46"
+                android:endY="46"
+                android:startX="2"
+                android:startY="2"
+                android:type="linear">
+                <item android:color="#FF0B1120" android:offset="0.0" />
+                <item android:color="#FF134E4A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Sweep wedge -->
+    <path
+        android:fillAlpha="0.25"
+        android:fillColor="#FF2DD4BF"
+        android:pathData="M24,24 L24,8.5 A15.5,15.5 0 0,1 38.5,18.5 Z" />
+    <!-- Radar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,8.5 A15.5,15.5 0 1,0 24,39.5 A15.5,15.5 0 1,0 24,8.5 Z"
+        android:strokeAlpha="0.80"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeWidth="1.4" />
+    <!-- Network X -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.5,14.5 L33.5,33.5"
+        android:strokeColor="#FF2DD4BF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.5,14.5 L14.5,33.5"
+        android:strokeColor="#FF38BDF8"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+    <!-- Nodes -->
+    <path android:fillColor="#FFCCFBF1" android:pathData="M14.5,12.3 A2.2,2.2 0 1,0 14.5,16.7 A2.2,2.2 0 1,0 14.5,12.3 Z" />
+    <path android:fillColor="#FF38BDF8" android:pathData="M33.5,12.3 A2.2,2.2 0 1,0 33.5,16.7 A2.2,2.2 0 1,0 33.5,12.3 Z" />
+    <path android:fillColor="#FF99F6E4" android:pathData="M14.5,31.3 A2.2,2.2 0 1,0 14.5,35.7 A2.2,2.2 0 1,0 14.5,31.3 Z" />
+    <path android:fillColor="#FF38BDF8" android:pathData="M33.5,31.3 A2.2,2.2 0 1,0 33.5,35.7 A2.2,2.2 0 1,0 33.5,31.3 Z" />
+    <!-- Radar blip + center -->
+    <path android:fillColor="#FF4ADE80" android:pathData="M31.5,16.2 A1.5,1.5 0 1,0 31.5,19.2 A1.5,1.5 0 1,0 31.5,16.2 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M24,21.6 A2.4,2.4 0 1,0 24,26.4 A2.4,2.4 0 1,0 24,21.6 Z" />
+</vector>

@@ -1,0 +1,20 @@
+[tools]
+rust = "stable"
+java = "17"
+gradle = "8.11.1"
+zig = "0.13.0"
+"cargo:cargo-ndk" = "latest"
+"cargo:cargo-zigbuild" = "latest"
+"cargo:cargo-xwin" = "latest"
+
+[tasks.build]
+run = "cargo xtask build all"
+
+[tasks.doctor]
+run = "cargo xtask doctor"
+
+[tasks.package]
+run = "cargo xtask package all"
+
+[tasks.verify]
+run = "cargo xtask release verify"

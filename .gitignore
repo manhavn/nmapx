@@ -1,0 +1,15 @@
+/target/
+/dist/
+/release/
+/.gradle/
+/.idea/
+/local.properties
+/apps/android/.gradle/
+/apps/android/build/
+/apps/android/app/build/
+/apps/android/app/src/main/jniLibs/
+/.intentionally-empty-file.o
+*.jks
+*.keystore
+*.p12
+keystore.properties

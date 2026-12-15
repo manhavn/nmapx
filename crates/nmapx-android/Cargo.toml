@@ -1,0 +1,15 @@
+[package]
+name = "nmapx-android"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+nmapx-core = { path = "../nmapx-core" }
+nmapx-output = { path = "../nmapx-output" }
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+jni = "0.21"
